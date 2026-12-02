@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-01T13:47:53+00:00",
+  "generated": "2026-12-02T14:48:56+00:00",
   "source": "https://www.imorph.dev/download",
   "release_base": "https://github.com/dahuodongliumaliang-spec/imorph-mirror/releases/download/latest",
   "versions": [
     {
       "tab": "global",
       "title": "Retail",
-      "version": "WoW 12.1.5.70961 · iMorph v1.5.338",
+      "version": "WoW 12.1.7.71240 · iMorph v1.5.348",
       "files": {
         "base": {
-          "name": "iMorph-1.5.338-global-retail-base-12.1.5.70961.zip",
-          "size": 164604,
-          "sha256": "2d1c294ad412275ad6b2346041c19ef52af173616faa1e0a285f736900941bd7"
+          "name": "iMorph-1.5.348-global-retail-base-12.1.7.71240.zip",
+          "size": 166266,
+          "sha256": "4765387a855355cba26b60067d665c14572eff15e0abf0dfe291c20832e7ead0"
         },
         "net": {
-          "name": "iMorph-1.5.338-global-retail-net-12.1.5.70961.zip",
-          "size": 189530,
-          "sha256": "b1e62fd40ad7d25391c1f3cf8ffee5058e6adf2ebf96561c3e834e0fab7ba49b"
+          "name": "iMorph-1.5.348-global-retail-net-12.1.7.71240.zip",
+          "size": 191182,
+          "sha256": "93b7aa05a446e779868ad263602258be4b148a09f56f65061398ea7a595737d5"
         },
         "menu": {
-          "name": "iMorph-1.5.338-global-retail-menu-12.1.5.70961.zip",
-          "size": 429374,
-          "sha256": "80d4d9c5ac686a95df0ed3065f317df0a19d67051e987ade35de50c64f2643e3"
+          "name": "iMorph-1.5.348-global-retail-menu-12.1.7.71240.zip",
+          "size": 430798,
+          "sha256": "f42ccc920f7cf1570d5ca92c64ef0cbcfb0389f3b8ab255514915bef7c59dac5"
         }
       }
     },
