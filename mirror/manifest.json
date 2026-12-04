@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T19:15:15+00:00",
+  "generated": "2026-12-04T12:34:18+00:00",
   "source": "https://www.imorph.dev/download",
   "release_base": "https://github.com/dahuodongliumaliang-spec/imorph-mirror/releases/download/latest",
   "versions": [
@@ -115,21 +115,21 @@
     },
     {
       "tab": "china",
-      "title": "Retail Outdated (20h)",
+      "title": "Retail Outdated (1d 13h)",
       "version": "WoW 12.1.5.70961 · iMorph v1.5.336 · Latest: 12.1.7.71263",
       "files": {
         "base": {
-          "name": "iMorph-1.5.336-china-retail-outdated-20h-base-12.1.5.70961.zip",
+          "name": "iMorph-1.5.336-china-retail-outdated-1d-13h-base-12.1.5.70961.zip",
           "size": 164958,
           "sha256": "23a32b2d8f7063595bd4e69db8ca05d87b2cc5190bcdcb00a25426ed074d9fd0"
         },
         "net": {
-          "name": "iMorph-1.5.336-china-retail-outdated-20h-net-12.1.5.70961.zip",
+          "name": "iMorph-1.5.336-china-retail-outdated-1d-13h-net-12.1.5.70961.zip",
           "size": 189846,
           "sha256": "f662ae8e51a2be98eeacd8b2cf8973688297925782d1126656514751f7e6ffa7"
         },
         "menu": {
-          "name": "iMorph-1.5.336-china-retail-outdated-20h-menu-12.1.5.70961.zip",
+          "name": "iMorph-1.5.336-china-retail-outdated-1d-13h-menu-12.1.5.70961.zip",
           "size": 429333,
           "sha256": "08afa03fdbbe6ebbe0986e529f0ef1cf9e12cce446b12d45f2142e7b6862a7f1"
         }
