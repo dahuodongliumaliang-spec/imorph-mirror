@@ -1,247 +1,247 @@
 {
-  "generated": "2026-12-05T00:32:37+00:00",
+  "generated": "2026-12-05T15:04:07+00:00",
   "source": "https://www.imorph.dev/download",
   "release_base": "https://github.com/dahuodongliumaliang-spec/imorph-mirror/releases/download/latest",
   "versions": [
     {
       "tab": "global",
       "title": "Retail",
-      "version": "WoW 12.1.7.71263 · iMorph v1.5.352",
+      "version": "WoW 12.1.7.71319 · iMorph v1.5.353",
       "files": {
         "base": {
-          "name": "iMorph-1.5.352-global-retail-base-12.1.7.71263.zip",
-          "size": 166264,
-          "sha256": "f3f09cd97c2ebb27157f71ab9c8efb9e09a675c9d5a46295d6ac5573b3ba7274"
+          "name": "iMorph-1.5.353-global-retail-base-12.1.7.71319.zip",
+          "size": 166258,
+          "sha256": "6e5472973102e32c942b490b3b2a83561162d608eb502f5e4bafec87747dde6a"
         },
         "net": {
-          "name": "iMorph-1.5.352-global-retail-net-12.1.7.71263.zip",
-          "size": 191148,
-          "sha256": "a6a0b9413c7e3c124e0c25fc0354765866a0bfaf4bdfbf14bf36ea3298b596c4"
+          "name": "iMorph-1.5.353-global-retail-net-12.1.7.71319.zip",
+          "size": 191153,
+          "sha256": "e5b2afbd1948c48a3f65a2a56e2e4944810f35c4d5e286f0cc29b35bda4b6eca"
         },
         "menu": {
-          "name": "iMorph-1.5.352-global-retail-menu-12.1.7.71263.zip",
-          "size": 430763,
-          "sha256": "7adf858307e81409e81824fa74e32f7585bbcbb0ff32d469306c3ce27fee6d72"
+          "name": "iMorph-1.5.353-global-retail-menu-12.1.7.71319.zip",
+          "size": 430761,
+          "sha256": "ba9dfcf78713a707d649ea8552d9005969b723d4538881830c0c2a3ab55dfb34"
         }
       }
     },
     {
       "tab": "global",
       "title": "Classic",
-      "version": "WoW 5.5.4.71089 · iMorph v1.5.343",
+      "version": "WoW 5.5.4.71317 · iMorph v1.5.353",
       "files": {
         "base": {
-          "name": "iMorph-1.5.343-global-classic-base-5.5.4.71089.zip",
-          "size": 164153,
-          "sha256": "e2b7da347219e7ef0a4d4871e2fe67a3108493d25f9da942fac5fbc5de89541d"
+          "name": "iMorph-1.5.353-global-classic-base-5.5.4.71317.zip",
+          "size": 165304,
+          "sha256": "a3083f3342c4f1b57cd9bb7d61e96ce60dd50462d9a0412b9ea6eeb8274fefc3"
         },
         "net": {
-          "name": "iMorph-1.5.343-global-classic-net-5.5.4.71089.zip",
-          "size": 189071,
-          "sha256": "f3407d4e86878006a2abe9607898344d23dfb9259595c506b48b513601963fc1"
+          "name": "iMorph-1.5.353-global-classic-net-5.5.4.71317.zip",
+          "size": 190120,
+          "sha256": "bd3118cf52c07e20d57e0e6a06d2d9c44a2e3f0bedf414eb0af51d9816140dd5"
         },
         "menu": {
-          "name": "iMorph-1.5.343-global-classic-menu-5.5.4.71089.zip",
-          "size": 427295,
-          "sha256": "44d44188e435ae54e1bf44a4881e260f87ebd1428b5138890fb6dd92d579202d"
+          "name": "iMorph-1.5.353-global-classic-menu-5.5.4.71317.zip",
+          "size": 428183,
+          "sha256": "804403a738af2c6f36c0c3ae11bd39a76e652e37eec24abea9f0d33d63b78d67"
         }
       }
     },
     {
       "tab": "global",
       "title": "Classic Era",
-      "version": "WoW 1.15.9.70576 · iMorph v1.5.323",
+      "version": "WoW 1.15.9.71313 · iMorph v1.5.353",
       "files": {
         "base": {
-          "name": "iMorph-1.5.323-global-classic-era-base-1.15.9.70576.zip",
-          "size": 133313,
-          "sha256": "7d07f2f0d57186ab6024ecd98ea4916b964a383292765635d14e1fa67e78b671"
+          "name": "iMorph-1.5.353-global-classic-era-base-1.15.9.71313.zip",
+          "size": 164131,
+          "sha256": "a7dc8efdd40be2818ce63ab496ddf9c1cee158c0b357284c8c60af7cb6607aac"
         },
         "net": {
-          "name": "iMorph-1.5.323-global-classic-era-net-1.15.9.70576.zip",
-          "size": 157848,
-          "sha256": "66e6833ce7a6920e4e53d0b9019ae7ec7b4c2f6c78a09ed889d287dfc84c9d42"
+          "name": "iMorph-1.5.353-global-classic-era-net-1.15.9.71313.zip",
+          "size": 189065,
+          "sha256": "1fa2af2e9b7433f3f6dd9502de7cb371f310e3d8eee54374bd98cfab8fc1e9c2"
         },
         "menu": {
-          "name": "iMorph-1.5.323-global-classic-era-menu-1.15.9.70576.zip",
-          "size": 374344,
-          "sha256": "167404c44aed59c066ad4ceaef6d4ccfc44ea471a1cd0e31622286a49a721434"
+          "name": "iMorph-1.5.353-global-classic-era-menu-1.15.9.71313.zip",
+          "size": 405796,
+          "sha256": "5f91dc64f14791c583979e23dd68430454c556456dc623ae4c4d02e562870b15"
         }
       }
     },
     {
       "tab": "global",
       "title": "Anniversary",
-      "version": "WoW 2.5.6.70577 · iMorph v1.5.323",
+      "version": "WoW 2.5.6.71321 · iMorph v1.5.353",
       "files": {
         "base": {
-          "name": "iMorph-1.5.323-global-anniversary-base-2.5.6.70577.zip",
-          "size": 134037,
-          "sha256": "7ccd83cc5d8f87a1742e71113efb4a719c9a4350bbe7af6d855056a59b76db33"
+          "name": "iMorph-1.5.353-global-anniversary-base-2.5.6.71321.zip",
+          "size": 164964,
+          "sha256": "1a36c7750a9daff16d196384d463ed93187edf88b1f22d8e690a4e21de5819c9"
         },
         "net": {
-          "name": "iMorph-1.5.323-global-anniversary-net-2.5.6.70577.zip",
-          "size": 158661,
-          "sha256": "da812f9d99dcc470cceb1d65881c4f1a3940b86869dfbffe09dd9f8dc4baa0b8"
+          "name": "iMorph-1.5.353-global-anniversary-net-2.5.6.71321.zip",
+          "size": 189767,
+          "sha256": "064b9f6f465bc09e159843b01dd0e44fabda8a357edc3d15a1d019c3518509cb"
         },
         "menu": {
-          "name": "iMorph-1.5.323-global-anniversary-menu-2.5.6.70577.zip",
-          "size": 394661,
-          "sha256": "2444542b39807810662671b292e3025c0e1e5c4e91a03f55944dec2aec4bb664"
+          "name": "iMorph-1.5.353-global-anniversary-menu-2.5.6.71321.zip",
+          "size": 427805,
+          "sha256": "a4ac2e92d3e8cea9bfb04c7241be4ed0607ba3a411e780b965e6ff2d2f006bb0"
         }
       }
     },
     {
       "tab": "global",
       "title": "Forever",
-      "version": "WoW 1.60.1.71139 · iMorph v1.5.352",
+      "version": "WoW 1.60.1.71309 · iMorph v1.5.353",
       "files": {
         "base": {
-          "name": "iMorph-1.5.352-global-forever-base-1.60.1.71139.zip",
-          "size": 165981,
-          "sha256": "039bee45628423c2c535467954dc32527ba899e83fd330d879902b44068ca783"
+          "name": "iMorph-1.5.353-global-forever-base-1.60.1.71309.zip",
+          "size": 165966,
+          "sha256": "71f0c0dab04a84996f3ced34bab2eb8d6684b4b407c7f4f2df69585d650ab1b7"
         },
         "net": {
-          "name": "iMorph-1.5.352-global-forever-net-1.60.1.71139.zip",
-          "size": 190880,
-          "sha256": "3f3e3122570ab532da65a2be3a9faece6134a8540da3fafba0415ce2d3772081"
+          "name": "iMorph-1.5.353-global-forever-net-1.60.1.71309.zip",
+          "size": 190869,
+          "sha256": "3adb7309298c708047535be889ab44c50af38c9292a05253c684c9db6416594c"
         },
         "menu": {
-          "name": "iMorph-1.5.352-global-forever-menu-1.60.1.71139.zip",
-          "size": 430479,
-          "sha256": "2efdb96d09198aab00297cd481ee112b648d1dd96971e8d4d56928fefc5dbbab"
+          "name": "iMorph-1.5.353-global-forever-menu-1.60.1.71309.zip",
+          "size": 430467,
+          "sha256": "56248eaebef92d3163c10cc881134810410789e98f24767168239a66803904ba"
         }
       }
     },
     {
       "tab": "china",
       "title": "Retail",
-      "version": "WoW 12.1.7.71263 · iMorph v1.5.339",
+      "version": "WoW 12.1.7.71319 · iMorph v1.5.341",
       "files": {
         "base": {
-          "name": "iMorph-1.5.339-china-retail-base-12.1.7.71263.zip",
-          "size": 166062,
-          "sha256": "aac346b2e3d596ac477120c84cc22b0130dbd1fbb7d2814b71d5b0dccc1dfeb4"
+          "name": "iMorph-1.5.341-china-retail-base-12.1.7.71319.zip",
+          "size": 166015,
+          "sha256": "b895815d0fd07bb38a3f3fb7f36a137b53dcce7612ced216765f388a7d9d2b94"
         },
         "net": {
-          "name": "iMorph-1.5.339-china-retail-net-12.1.7.71263.zip",
-          "size": 190940,
-          "sha256": "0c3d84b97c0036bb1c2280d2267fb5c6e7fd55d86830999169c0b243037b84f5"
+          "name": "iMorph-1.5.341-china-retail-net-12.1.7.71319.zip",
+          "size": 190930,
+          "sha256": "22f9811d470b46858d7ad0ce72fd9478cac42ced88131aa3327aa9f6e7115301"
         },
         "menu": {
-          "name": "iMorph-1.5.339-china-retail-menu-12.1.7.71263.zip",
-          "size": 430338,
-          "sha256": "c3fbd05e04de8c9277967885c9c72a3713661ebd7bd92d8c0d799d0d6b4a6afc"
+          "name": "iMorph-1.5.341-china-retail-menu-12.1.7.71319.zip",
+          "size": 430352,
+          "sha256": "4c34334df3d6f6fc90218fbcd8248125ca0c6362bda763b46cfcb052a9c9c63d"
         }
       }
     },
     {
       "tab": "china",
       "title": "Classic",
-      "version": "WoW 5.5.4.71089 · iMorph v1.5.339",
+      "version": "WoW 5.5.4.71317 · iMorph v1.5.340",
       "files": {
         "base": {
-          "name": "iMorph-1.5.339-china-classic-base-5.5.4.71089.zip",
-          "size": 164104,
-          "sha256": "9924470b1e6ece1a011ab47c2f47266ada7dd2325c9e2a4033ec30db6cfc96cb"
+          "name": "iMorph-1.5.340-china-classic-base-5.5.4.71317.zip",
+          "size": 165214,
+          "sha256": "57758a50354dc4f3984959771b2c77f5e7b7e65073496431b835119337deef31"
         },
         "net": {
-          "name": "iMorph-1.5.339-china-classic-net-5.5.4.71089.zip",
-          "size": 188975,
-          "sha256": "1a107f8840a43d96ee72331dd4f148f99a547688953dfceedee4765a0999fd4b"
+          "name": "iMorph-1.5.340-china-classic-net-5.5.4.71317.zip",
+          "size": 189959,
+          "sha256": "ed4dc81b128722d54486451773d51339e640c5f6e9acd84a86d15bf7164e7084"
         },
         "menu": {
-          "name": "iMorph-1.5.339-china-classic-menu-5.5.4.71089.zip",
-          "size": 427148,
-          "sha256": "e98be8bc332f7675de905b81d9b8371af5aa196132e826b9f7cdf593e8633ac1"
+          "name": "iMorph-1.5.340-china-classic-menu-5.5.4.71317.zip",
+          "size": 428175,
+          "sha256": "2932fb7065aa8b2f085742776500d4512c7e2894f330c26e872908875b60dd68"
         }
       }
     },
     {
       "tab": "china",
       "title": "Classic Era",
-      "version": "WoW 1.15.9.70576 · iMorph v1.5.325",
+      "version": "WoW 1.15.9.71313 · iMorph v1.5.341",
       "files": {
         "base": {
-          "name": "iMorph-1.5.325-china-classic-era-base-1.15.9.70576.zip",
-          "size": 133169,
-          "sha256": "d1431f76b4c1c2541e9a969347a8c36943ca6d74ac9470250a1757034dcfd058"
+          "name": "iMorph-1.5.341-china-classic-era-base-1.15.9.71313.zip",
+          "size": 164089,
+          "sha256": "df8c118bb1ceab4707cee27b9b25b5344ea709910697b07f486607221e0c394a"
         },
         "net": {
-          "name": "iMorph-1.5.325-china-classic-era-net-1.15.9.70576.zip",
-          "size": 157709,
-          "sha256": "766d95c097268fb0ae333db1d60beff42042e6eea9f07d5ce7c7c0d49714054a"
+          "name": "iMorph-1.5.341-china-classic-era-net-1.15.9.71313.zip",
+          "size": 189051,
+          "sha256": "b753a3023554a425713c776d5684b33f8d47eac8ab8158ac1512ee5d082c67ce"
         },
         "menu": {
-          "name": "iMorph-1.5.325-china-classic-era-menu-1.15.9.70576.zip",
-          "size": 374278,
-          "sha256": "d443ec42d1677a1b8225df33c85d49732175f1395725e1b841d08285012aee69"
+          "name": "iMorph-1.5.341-china-classic-era-menu-1.15.9.71313.zip",
+          "size": 405761,
+          "sha256": "a755047b36809146bf1e085652319ef39a8feb07b0e0535ccd8c6171a46084bf"
         }
       }
     },
     {
       "tab": "china",
       "title": "Anniversary",
-      "version": "WoW 2.5.6.70577 · iMorph v1.5.327",
+      "version": "WoW 2.5.6.71321 · iMorph v1.5.341",
       "files": {
         "base": {
-          "name": "iMorph-1.5.327-china-anniversary-base-2.5.6.70577.zip",
-          "size": 134097,
-          "sha256": "aa3032a4ffa8e230f3af9fe891b7c1aa1c1e8968464e6f5aedebce5ee86a2e7f"
+          "name": "iMorph-1.5.341-china-anniversary-base-2.5.6.71321.zip",
+          "size": 164989,
+          "sha256": "4d97d9947e56422cb75e425ffb84cc8441bca4996cdf93cd176455aa90680ec2"
         },
         "net": {
-          "name": "iMorph-1.5.327-china-anniversary-net-2.5.6.70577.zip",
-          "size": 158723,
-          "sha256": "74f4decd6a24534155e6d9366d57081bc173b6eea4f526b06bfc5a952efc818e"
+          "name": "iMorph-1.5.341-china-anniversary-net-2.5.6.71321.zip",
+          "size": 189807,
+          "sha256": "c3f6a20718b2b98c38fc6018c9446c5b35225c8f415434a6cfd53ecad45f179f"
         },
         "menu": {
-          "name": "iMorph-1.5.327-china-anniversary-menu-2.5.6.70577.zip",
-          "size": 394774,
-          "sha256": "e54fe52b4042e64dc5a5c60242fce0c082a7242ce15413ffc2e620f19abe4b02"
+          "name": "iMorph-1.5.341-china-anniversary-menu-2.5.6.71321.zip",
+          "size": 428032,
+          "sha256": "9c5b49700f14f1b3ae634ba080ee7f5e7a03946db4306aab25d57e170abec909"
         }
       }
     },
     {
       "tab": "china",
       "title": "Classic Titan",
-      "version": "WoW 3.80.2.70522 · iMorph v1.5.323",
+      "version": "WoW 3.80.2.71312 · iMorph v1.5.339",
       "files": {
         "base": {
-          "name": "iMorph-1.5.323-china-classic-titan-base-3.80.2.70522.zip",
-          "size": 133801,
-          "sha256": "ebca5b90c3c0c6931846b1417114e0a855156316a693c88795cf430e2001084c"
+          "name": "iMorph-1.5.339-china-classic-titan-base-3.80.2.71312.zip",
+          "size": 164823,
+          "sha256": "7fced29e4d1f05b616ce8efd36e1f288d39613c9799ccfcd17d0e0804702029f"
         },
         "net": {
-          "name": "iMorph-1.5.323-china-classic-titan-net-3.80.2.70522.zip",
-          "size": 158382,
-          "sha256": "5f42a59defbf9ff65af6d4771ac1115d46a39f086deeea5aaf77f99b96ef87cf"
+          "name": "iMorph-1.5.339-china-classic-titan-net-3.80.2.71312.zip",
+          "size": 189610,
+          "sha256": "369f87b4e6cea351a1e7699c88962d4eda442e032fb6683036c26dccb0fc5b9c"
         },
         "menu": {
-          "name": "iMorph-1.5.323-china-classic-titan-menu-3.80.2.70522.zip",
-          "size": 394461,
-          "sha256": "e3b8c9b4cf1b767bd58c42a6cb55968bac4b4441e99d34bd9838d41fcff20a37"
+          "name": "iMorph-1.5.339-china-classic-titan-menu-3.80.2.71312.zip",
+          "size": 427741,
+          "sha256": "013209e8749c01b121a29f98de0b2e14ef96871407b589d5b929c3ac96c8fe30"
         }
       }
     },
     {
       "tab": "china",
       "title": "Forever",
-      "version": "WoW 1.60.1.71139 · iMorph v1.5.339",
+      "version": "WoW 1.60.1.71309 · iMorph v1.5.340",
       "files": {
         "base": {
-          "name": "iMorph-1.5.339-china-forever-base-1.60.1.71139.zip",
-          "size": 165026,
-          "sha256": "e15ecd8f01d52823f837b506bbe3a6b52ff1fcf74ea920f6e40dc12e4d31342c"
+          "name": "iMorph-1.5.340-china-forever-base-1.60.1.71309.zip",
+          "size": 165934,
+          "sha256": "c535d75977db7b43b0679eac2c9a9ccdd2ed9d2aabad92ef13d5230ceb9ce311"
         },
         "net": {
-          "name": "iMorph-1.5.339-china-forever-net-1.60.1.71139.zip",
-          "size": 189827,
-          "sha256": "2f6edc5904143801c4622859719fd11657d04b948d60aa1eaff9da4f9558ba3c"
+          "name": "iMorph-1.5.340-china-forever-net-1.60.1.71309.zip",
+          "size": 190831,
+          "sha256": "948563a87c9b2a3f1c3a304dc4c79346289eed79558a66140b424b443eaccd9b"
         },
         "menu": {
-          "name": "iMorph-1.5.339-china-forever-menu-1.60.1.71139.zip",
-          "size": 429379,
-          "sha256": "94c8cc3135039da6941590f5fd015f22645536316481ccb9b6cd07515a1d0ca2"
+          "name": "iMorph-1.5.340-china-forever-menu-1.60.1.71309.zip",
+          "size": 430323,
+          "sha256": "e638c1e5e60f2a0d7dd5bbdb49902ccaadf81ecab122a5601dd31dae25ae0f94"
         }
       }
     }
