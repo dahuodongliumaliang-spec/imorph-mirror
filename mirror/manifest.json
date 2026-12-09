@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T22:57:41+00:00",
+  "generated": "2026-12-09T09:07:40+00:00",
   "source": "https://www.imorph.dev/download",
   "release_base": "https://github.com/dahuodongliumaliang-spec/imorph-mirror/releases/download/latest",
   "versions": [
@@ -94,22 +94,22 @@
     {
       "tab": "global",
       "title": "Forever",
-      "version": "WoW 1.60.1.71309 · iMorph v1.5.353",
+      "version": "WoW 1.60.1.71346 · iMorph v1.5.354",
       "files": {
         "base": {
-          "name": "iMorph-1.5.353-global-forever-base-1.60.1.71309.zip",
-          "size": 165966,
-          "sha256": "71f0c0dab04a84996f3ced34bab2eb8d6684b4b407c7f4f2df69585d650ab1b7"
+          "name": "iMorph-1.5.354-global-forever-base-1.60.1.71346.zip",
+          "size": 165968,
+          "sha256": "291ce82bdb8913d52317bfe7bde1c1a78b5bcd2c824098c0a913f011808d85f2"
         },
         "net": {
-          "name": "iMorph-1.5.353-global-forever-net-1.60.1.71309.zip",
-          "size": 190869,
-          "sha256": "3adb7309298c708047535be889ab44c50af38c9292a05253c684c9db6416594c"
+          "name": "iMorph-1.5.354-global-forever-net-1.60.1.71346.zip",
+          "size": 190867,
+          "sha256": "0aa5b4fbb9a8d8d6c5d4164794f7bb740651447bff6c113dd6282c9cb7d29234"
         },
         "menu": {
-          "name": "iMorph-1.5.353-global-forever-menu-1.60.1.71309.zip",
-          "size": 430467,
-          "sha256": "56248eaebef92d3163c10cc881134810410789e98f24767168239a66803904ba"
+          "name": "iMorph-1.5.354-global-forever-menu-1.60.1.71346.zip",
+          "size": 430470,
+          "sha256": "70e29476e76d99bc1a7e57bcf69a961f92e48df5d9f1697d361b18c616d94672"
         }
       }
     },
@@ -226,22 +226,22 @@
     {
       "tab": "china",
       "title": "Forever",
-      "version": "WoW 1.60.1.71309 · iMorph v1.5.340",
+      "version": "WoW 1.60.1.71346 · iMorph v1.5.341",
       "files": {
         "base": {
-          "name": "iMorph-1.5.340-china-forever-base-1.60.1.71309.zip",
-          "size": 165934,
-          "sha256": "c535d75977db7b43b0679eac2c9a9ccdd2ed9d2aabad92ef13d5230ceb9ce311"
+          "name": "iMorph-1.5.341-china-forever-base-1.60.1.71346.zip",
+          "size": 165941,
+          "sha256": "57a3ad02535b67aa0b18105cb0c8d5f7ce1249ab86382dd2bd1a475c625a0d12"
         },
         "net": {
-          "name": "iMorph-1.5.340-china-forever-net-1.60.1.71309.zip",
-          "size": 190831,
-          "sha256": "948563a87c9b2a3f1c3a304dc4c79346289eed79558a66140b424b443eaccd9b"
+          "name": "iMorph-1.5.341-china-forever-net-1.60.1.71346.zip",
+          "size": 190840,
+          "sha256": "e08b5c3faf3c07aeb7b269345a63f751b5a11dd268a663b7bef46749fc42d5c3"
         },
         "menu": {
-          "name": "iMorph-1.5.340-china-forever-menu-1.60.1.71309.zip",
-          "size": 430323,
-          "sha256": "e638c1e5e60f2a0d7dd5bbdb49902ccaadf81ecab122a5601dd31dae25ae0f94"
+          "name": "iMorph-1.5.341-china-forever-menu-1.60.1.71346.zip",
+          "size": 430333,
+          "sha256": "a1e63ee3a5e33832e20cb954afd21f548c251c953e4571bb0f7c6ed22244b69f"
         }
       }
     }
