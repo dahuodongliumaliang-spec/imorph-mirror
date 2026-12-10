@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-10T02:11:21+00:00",
+  "generated": "2026-12-10T21:51:26+00:00",
   "source": "https://www.imorph.dev/download",
   "release_base": "https://github.com/dahuodongliumaliang-spec/imorph-mirror/releases/download/latest",
   "versions": [
     {
       "tab": "global",
       "title": "Retail",
-      "version": "WoW 12.1.7.71319 · iMorph v1.5.353",
+      "version": "WoW 12.1.7.71401 · iMorph v1.5.355",
       "files": {
         "base": {
-          "name": "iMorph-1.5.353-global-retail-base-12.1.7.71319.zip",
-          "size": 166258,
-          "sha256": "6e5472973102e32c942b490b3b2a83561162d608eb502f5e4bafec87747dde6a"
+          "name": "iMorph-1.5.355-global-retail-base-12.1.7.71401.zip",
+          "size": 166815,
+          "sha256": "18dcd1c1e815b903eea31384a95bfe7d4251ca07f116d2aafa9ed92b0c7e488b"
         },
         "net": {
-          "name": "iMorph-1.5.353-global-retail-net-12.1.7.71319.zip",
-          "size": 191153,
-          "sha256": "e5b2afbd1948c48a3f65a2a56e2e4944810f35c4d5e286f0cc29b35bda4b6eca"
+          "name": "iMorph-1.5.355-global-retail-net-12.1.7.71401.zip",
+          "size": 191652,
+          "sha256": "96d6f3b0abcc65e4ecaa1339cda76c2abd27a951916aec8eac2d79db22528630"
         },
         "menu": {
-          "name": "iMorph-1.5.353-global-retail-menu-12.1.7.71319.zip",
-          "size": 430761,
-          "sha256": "ba9dfcf78713a707d649ea8552d9005969b723d4538881830c0c2a3ab55dfb34"
+          "name": "iMorph-1.5.355-global-retail-menu-12.1.7.71401.zip",
+          "size": 431236,
+          "sha256": "9019da14666fa219b3e343cd076699311a89a091020be48a6aefd8721bc53856"
         }
       }
     },
@@ -115,21 +115,21 @@
     },
     {
       "tab": "china",
-      "title": "Retail",
-      "version": "WoW 12.1.7.71319 · iMorph v1.5.341",
+      "title": "Retail Outdated (18h)",
+      "version": "WoW 12.1.7.71319 · iMorph v1.5.341 · Latest: 12.1.7.71401",
       "files": {
         "base": {
-          "name": "iMorph-1.5.341-china-retail-base-12.1.7.71319.zip",
+          "name": "iMorph-1.5.341-china-retail-outdated-18h-base-12.1.7.71319.zip",
           "size": 166015,
           "sha256": "b895815d0fd07bb38a3f3fb7f36a137b53dcce7612ced216765f388a7d9d2b94"
         },
         "net": {
-          "name": "iMorph-1.5.341-china-retail-net-12.1.7.71319.zip",
+          "name": "iMorph-1.5.341-china-retail-outdated-18h-net-12.1.7.71319.zip",
           "size": 190930,
           "sha256": "22f9811d470b46858d7ad0ce72fd9478cac42ced88131aa3327aa9f6e7115301"
         },
         "menu": {
-          "name": "iMorph-1.5.341-china-retail-menu-12.1.7.71319.zip",
+          "name": "iMorph-1.5.341-china-retail-outdated-18h-menu-12.1.7.71319.zip",
           "size": 430352,
           "sha256": "4c34334df3d6f6fc90218fbcd8248125ca0c6362bda763b46cfcb052a9c9c63d"
         }
