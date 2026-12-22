@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T13:24:02+00:00",
+  "generated": "2026-12-22T22:42:48+00:00",
   "source": "https://www.imorph.dev/download",
   "release_base": "https://github.com/dahuodongliumaliang-spec/imorph-mirror/releases/download/latest",
   "versions": [
@@ -93,21 +93,21 @@
     },
     {
       "tab": "global",
-      "title": "Forever",
-      "version": "WoW 1.60.1.71542 · iMorph v1.5.388",
+      "title": "Forever Outdated (31m)",
+      "version": "WoW 1.60.1.71542 · iMorph v1.5.388 · Latest: 1.60.1.71619",
       "files": {
         "base": {
-          "name": "iMorph-1.5.388-global-forever-base-1.60.1.71542.zip",
+          "name": "iMorph-1.5.388-global-forever-outdated-31m-base-1.60.1.71542.zip",
           "size": 2024338,
           "sha256": "0ef8a2da8ab439f2ca30f0359c9dbdb80292d65b6ab7046e63f47c3ff8b44c49"
         },
         "net": {
-          "name": "iMorph-1.5.388-global-forever-net-1.60.1.71542.zip",
+          "name": "iMorph-1.5.388-global-forever-outdated-31m-net-1.60.1.71542.zip",
           "size": 2283345,
           "sha256": "b9aff93b2fedda07cb6246ae4dd492548c0ab1627b6707f54ce4d58b4e3c4e60"
         },
         "menu": {
-          "name": "iMorph-1.5.388-global-forever-menu-1.60.1.71542.zip",
+          "name": "iMorph-1.5.388-global-forever-outdated-31m-menu-1.60.1.71542.zip",
           "size": 430470,
           "sha256": "70e29476e76d99bc1a7e57bcf69a961f92e48df5d9f1697d361b18c616d94672"
         }
@@ -115,21 +115,21 @@
     },
     {
       "tab": "china",
-      "title": "Retail Outdated (3d 14h)",
+      "title": "Retail Outdated (3d 23h)",
       "version": "WoW 12.1.7.71423 · iMorph v1.5.355 · Latest: 12.1.7.71586",
       "files": {
         "base": {
-          "name": "iMorph-1.5.355-china-retail-outdated-3d-14h-base-12.1.7.71423.zip",
+          "name": "iMorph-1.5.355-china-retail-outdated-3d-23h-base-12.1.7.71423.zip",
           "size": 2015423,
           "sha256": "f4db643145505ccfe9d62a22b1e6378cf622c071599b6699c512b269a32fbe0b"
         },
         "net": {
-          "name": "iMorph-1.5.355-china-retail-outdated-3d-14h-net-12.1.7.71423.zip",
+          "name": "iMorph-1.5.355-china-retail-outdated-3d-23h-net-12.1.7.71423.zip",
           "size": 191194,
           "sha256": "dfc5ac125ebbdd00535ef556d6a1df9404af67ce761f4c48fedb3b2e1c40e074"
         },
         "menu": {
-          "name": "iMorph-1.5.355-china-retail-outdated-3d-14h-menu-12.1.7.71423.zip",
+          "name": "iMorph-1.5.355-china-retail-outdated-3d-23h-menu-12.1.7.71423.zip",
           "size": 430628,
           "sha256": "3e2640d00851abad6721d7c69a48af473901bfd8ba316fa48f58f4d50e7bbe14"
         }
@@ -225,21 +225,21 @@
     },
     {
       "tab": "china",
-      "title": "Forever",
-      "version": "WoW 1.60.1.71542 · iMorph v1.5.344",
+      "title": "Forever Outdated (31m)",
+      "version": "WoW 1.60.1.71542 · iMorph v1.5.344 · Latest: 1.60.1.71619",
       "files": {
         "base": {
-          "name": "iMorph-1.5.344-china-forever-base-1.60.1.71542.zip",
+          "name": "iMorph-1.5.344-china-forever-outdated-31m-base-1.60.1.71542.zip",
           "size": 166272,
           "sha256": "68c4079e4b6a4caeaa891a08a97147f884b6ca8023392f2a561e7976ef0d706e"
         },
         "net": {
-          "name": "iMorph-1.5.344-china-forever-net-1.60.1.71542.zip",
+          "name": "iMorph-1.5.344-china-forever-outdated-31m-net-1.60.1.71542.zip",
           "size": 191133,
           "sha256": "c1e3c6c4e79204615e9874246f4cac0a5c529931221d5155c46c43422f550603"
         },
         "menu": {
-          "name": "iMorph-1.5.344-china-forever-menu-1.60.1.71542.zip",
+          "name": "iMorph-1.5.344-china-forever-outdated-31m-menu-1.60.1.71542.zip",
           "size": 430556,
           "sha256": "fee8e7d8c84a3dd731eb29519d6d6db7644414c6266b544055b24ec8abb7ccd9"
         }
